@@ -1,8 +1,6 @@
 Meeting of the Provisional Board of Directors
 =============================================
 
-[TOC]
-
 Date and Location
 -----------------
 
