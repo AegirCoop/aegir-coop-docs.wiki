@@ -4,7 +4,7 @@ Meeting of the Provisional Board of Directors
 Date and Location
 -----------------
 
-February 4, 2016, at 20:00 UTC online at [https://appear.in/aegir.coop](https://appear.in/aegir.coop).
+February 4, 2016, at [20:00 UTC](http://www.timeanddate.com/worldclock/meetingdetails.html?year=2016&month=2&day=4&hour=20&min=0&sec=0&p1=16&p2=179&p3=42&p4=165&p5=224) online at [https://appear.in/aegir.coop](https://appear.in/aegir.coop).
 
 Opening
 -------
