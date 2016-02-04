@@ -1,6 +1,13 @@
 Meeting of the Provisional Board of Directors
 =============================================
 
+<table><tr>
+<td><img src="http://www.i2clipart.com/cliparts/8/b/a/c/clipart-warning-sign-8bac.png" /></td>
+<td>This page is currently being edited online <a href="https://pad.riseup.net/p/aegir.coop-meeting">here</a>. Please make changes there. Any changes you make here may be lost otherwise.</td>
+<td><img src="http://www.i2clipart.com/cliparts/8/b/a/c/clipart-warning-sign-8bac.png" /></td>
+</tr></table>
+
+
 Date and Location
 -----------------
 
