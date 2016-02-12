@@ -1,13 +1,6 @@
 Meeting of the Provisional Board of Directors
 =============================================
 
-<table><tr>
-<td><img src="http://www.i2clipart.com/cliparts/8/b/a/c/clipart-warning-sign-8bac.png" /></td>
-<td>This page is currently being edited online <a href="https://pad.riseup.net/p/aegir.coop-meeting">here</a>. Please make changes there. Any changes you make here may be lost otherwise.</td>
-<td><img src="http://www.i2clipart.com/cliparts/8/b/a/c/clipart-warning-sign-8bac.png" /></td>
-</tr></table>
-
-
 Date and Location
 -----------------
 
@@ -17,11 +10,14 @@ Opening
 -------
 
 The special meeting of the Aegir Cooperative Provisional Board was called to
-order at **[time]** (UTC) on **[date]** by **[name]**.
+order at 20:09 (UTC) on February 11, 2016 by Christopher Gervais.
 
 ### Present
 
-* **[name]**
+* Herman van Rink
+* Christopher Gervais
+* Joseph Leon
+* Guillaume Boudrias
 
 ### Quorum Validation:
 
@@ -29,14 +25,20 @@ N/A
 
 ### Determination of Chairperson(s)
 
-It was agreed that **[]** preside over the meeting.
+It was agreed that Christopher Gervais preside over the meeting.
+
+### Adoption of the previous meeting's minutes
+
+https://github.com/AegirCoop/aegir-coop-docs/wiki/2016-02-04:-Meeting-of-the-Provisional-Board-of-Directors
 
 Old Business
 ------------
 
 ### Tasks from last meeting
 
-* [Christopher] Send email re. coop forms
+* [Christopher] Sent email re. coop forms **done**
+
+Christopher will send further follow-ups to clarify next steps.
 
 
 New Business
@@ -44,9 +46,28 @@ New Business
 
 ### 1. Review current business plan
 
+* https://docs.google.com/spreadsheets/d/1h9prbW0Z65Ykt5hPWAhzXsiDbpPesuw0ddM6w-cNMYw/edit?usp=sharing
+
 #### 1.1. Discussion & questions
 
-### 2. Item 2
+To be added to the business plan:
+ * Training
+ * Health checks (mandatory for Enterprise+ clients?)
+ * Coop specific development
+ ** support module
+
+Enterprise solution probably has to be negotiated specifically, the table is more of a template.
+
+Do we have employees or consultants?
+A: Ideally, the coop itself doesn't have employees. We dispatch the work to the companies (members), the number of employees refers to the total number of full-time people required to do everything
+
+Development time for Aegir itself is not normally included. The coop can however facilitate feature requests, and get a quote from one of the members.
+
+The coop can be used to resell services. If one of the members needs help on a project then another could be hired via the coop.
+
+#### Tasks
+
+* Christopher will send follow-up email.
 
 Special Projects
 ----------------
@@ -67,7 +88,7 @@ Work remains to establish the coop. This includes:
         * Review by Coop consultant (maybe)
 * Agree on business model:
     * Requires:
-        * Review of financial model with coop members
+        * Review of financial model with coop members **partial**
 * Write business plan:
     * Requires:
         * Agreement on business model
@@ -99,8 +120,8 @@ Closing
 
 It was agreed to have the board meetings on Thursdays at 20:00 (UTC). Currently the location is online at https://appear.in/aegir.coop.
 
-Thus, the next board meeting is scheduled for Thursdays, **[date]**, at 20:00 (UTC).
+Thus, the next board meeting is scheduled for Thursdays, February 18, at 20:00 (UTC).
 
 ### Adjournment
 
-At 21:00, **[name]** made a motion to adjourn the meeting, **[name]** seconded it.
+At 21:11, Christopher made a motion to adjourn the meeting, Herman seconded it.
