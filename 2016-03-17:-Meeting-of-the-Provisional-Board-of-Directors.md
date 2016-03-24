@@ -39,13 +39,12 @@ Old Business
  
 ### Tasks from last meeting
 
- 
-[Christopher] Send follow-up email re. coop forms [done]
-[Christopher] Send follow-up email re. business plan [done]
-[Christopher] Follow-up w/ Forest Mars re. OpenCamps (AegirCamp?) [done]
-[Christopher] Follow-up w/ GWU (AegirSummit?) [done]
-[Christopher] Follow-up will contact GovCon re. training/in-kind-sponsorship [TBD]
-[Herman, Christopher, ... ] Review http://aegirhostingsystem.com/ -- being re-built on GPL theme. [TBD]
+* [Christopher] Send follow-up email re. coop forms [done]
+* [Christopher] Send follow-up email re. business plan [done]
+* [Christopher] Follow-up w/ Forest Mars re. OpenCamps (AegirCamp?) [done]
+* [Christopher] Follow-up w/ GWU (AegirSummit?) [done]
+* [Christopher] Follow-up will contact GovCon re. training/in-kind-sponsorship [TBD]
+* [Herman, Christopher, ... ] Review http://aegirhostingsystem.com/ -- being re-built on GPL theme. [TBD]
 
 
 New Business
