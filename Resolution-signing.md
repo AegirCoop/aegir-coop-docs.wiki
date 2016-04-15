@@ -1,3 +1,6 @@
+*N.B* This text has been incorporated into our draft procedures at: http://coop.aegirproject.org/procedures/signing/
+
+
 The Aegir co-op's bylaws, policies, and other documents of similar import, must remain un-altered, except by decision of a properly constituted assembly of members. We use git to keep a history of changes to the documents contained in this repository. To ensure the validity of such changes, we propose the following tools and processes.
 
 Tools
