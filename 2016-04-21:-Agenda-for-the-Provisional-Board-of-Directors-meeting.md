@@ -16,7 +16,7 @@ order at **20:00** (UTC) on 2016-04-21 by **TBD**.
 ### Present
  
 * TBD
- 
+
 ### Quorum Validation:
  
 N/A
@@ -30,22 +30,22 @@ It was agreed that **TBD** preside over the meeting.
 We will have an increasing amount of material to cover in each meeting. In order to make the most effective use of our time, I'd like to propose the following:
     
 * Items to be discussed ought to be added to the agenda no less than 24 hours before the next meeting. This will give participants a chance to:
-  * properly prepare for the meeting (reading back-ground material, etc.)
-  * determine how critical their participation in the meeting is, base on their interest in the issue planned for discussion.
+ * properly prepare for the meeting (reading back-ground material, etc.)
+ * determine how critical their participation in the meeting is, base on their interest in the issue planned for discussion.
 * New items ought to have an estimated time for discussion (e.g., [5m], [10m])
 * The agenda should be emailed to participants, or otherwise posted 24 hours before the next meeting
 * Amendments to the proposed agenda can be accepted by the participants during the opening of the meeting, to accomodate emergencies, or recent events. However, unless the items require immediate attention, they should be added to the bottom of the agenda, to allow as many of the planned topics to be discussed as possible.
 * To maintain focus, I propose that any member can call out "weeds!" to indicate that we're delving too deep into the details on a particular topic, or wandering off-topic altogether.
-  * Ref.: http://english.stackexchange.com/questions/225595/whats-the-origin-of-the-phrase-into-the-weeds.
-  * This should not be interpreted as rude or dismissive of the issues under discussion. Rather, that those issues were either:
-      * not planned for discussion during that meeting, perhaps require their own topic in the next meeting
-      * only a subset of the members need to be involved in the discussion, it can be taken to a different venue, following the meeting in progress
-      * require more more background preparation, research, discovery, etc. to allow discussion in a larger group to be more succinct.
-  * The next steps would be to:
-      * add a task to follow up on the discussion
-      * assign the task to the participants most interested in pursuing it
-      * return to the topic in the agenda
- 
+  * Ref.: http://english.stackexchange.com/questions/225595/whats-the-origin-of-the-phrase-into-the-weeds.
+  * This should not be interpreted as rude or dismissive of the issues under discussion. Rather, that those issues were either:
+    * not planned for discussion during that meeting, perhaps require their own topic in the next meeting
+    * only a subset of the members need to be involved in the discussion, it can be taken to a different venue, following the meeting in progress
+    * require more more background preparation, research, discovery, etc. to allow discussion in a larger group to be more succinct.
+  * The next steps would be to:
+    * add a task to follow up on the discussion
+    * assign the task to the participants most interested in pursuing it
+    * return to the topic in the agenda
+
 Old Business [5m]
 ------------
 
@@ -130,26 +130,27 @@ The following events are targeted by the co-op team for participation. They are 
 #### 3.2. Sites
 
 coop:
-* aegir.coop
-  * Install civi/drupal for signups, etc. on  new server (once it's ready)
-* aegirhostingsystem.com
-  * deploy from backup (?) on  new server (once it's ready)
-* ask.aegir.support
-  * investigate current state of site
-* help.aegir.support/rt
-  * Schedule RT review
-  * Write up procedures for new clients, etc.
+* aegir.coop:
+  * Install civi/drupal for signups, etc. on  new server (once it's ready)
+* aegirhostingsystem.com:
+  * deploy from backup (?) on  new server (once it's ready)
+* ask.aegir.support:
+  * investigate current state of site
+* help.aegir.support/rt:
+  * Schedule RT review
+  * Write up procedures for new clients, etc.
 * coop.aegirproject.org (move/alias to docs.aegir.coop?)
 
 project:
-* aegirproject.org
-  * redirect to aegirhostingsystem.com? vice-versa?
-* docs.aegirproject.org
-  * Add Aegir branding (copy from coop docs)
-  * Add links to api site, aegirproject.org, etc.
-* api.aegirproject.org
-  * migrate to new server (once it's ready)
-  * add menu/links back to docs, aegirproject.org, etc.
+
+* aegirproject.org:
+  * redirect to aegirhostingsystem.com? vice-versa?
+* docs.aegirproject.org:
+  * Add Aegir branding (copy from coop docs)
+  * Add links to api site, aegirproject.org, etc.
+* api.aegirproject.org:
+  * migrate to new server (once it's ready)
+  * add menu/links back to docs, aegirproject.org, etc.
 
 
 ### 4. External Board members [10m]
@@ -198,7 +199,7 @@ http://coop.aegirproject.org/procedures/signing/
 ### 7. Continue reviewing draft by-laws [30m]
 
 * TBD
- 
+
 Special Projects
 ----------------
  
@@ -207,47 +208,47 @@ Special Projects
 Work remains to establish the coop. This includes:
  
 * Submit forms to register our cooperative status with the Québec Government
-    * Requires:
-        * Agreement on the form particulars [done]
-        * Signatures from founding members [done]
+  * Requires:
+    * Agreement on the form particulars [done]
+    * Signatures from founding members [done]
 * Finalize Coop by-laws, req'd following acceptance of coop forms
-    * Requires:
-        * Further linking into Law on Cooperatives, for easy reference.
-        * Further cleanup, editing and re-writing
-        * Individual review by Provisional Board members
-        * Review by Coop consultant
+  * Requires:
+    * Further linking into Law on Cooperatives, for easy reference.
+    * Further cleanup, editing and re-writing
+    * Individual review by Provisional Board members
+    * Review by Coop consultant
 * Agree on business model:
-    * Requires:
-        * Review of financial model with coop members [done]
+  * Requires:
+    * Review of financial model with coop members [done]
 * Write business plan:
-    * Requires:
-        * Agreement on business model [done]
-        * Write-up of explanatory text
+  * Requires:
+    * Agreement on business model [done]
+    * Write-up of explanatory text
 * Finish building marketing site
-    * Requires:
-        * Some design work [WIP - theme conversion] 
-        * Fleshing out text for [done]
+  * Requires:
+    * Some design work [WIP - theme conversion] 
+    * Fleshing out text for [done]
 * Register 'aegir.coop' domain
-    * Blocked by:
-        * Need to provide Gov't coop approval for registration to proceed; may be able to reserve.
+  * Blocked by:
+    * Need to provide Gov't coop approval for registration to proceed; may be able to reserve.
 * Finish and approve public policies
-    * Requires:
-        * Review and adoption by board
-    * These include:
-        * Privacy Policy
-        * Scope/terms of Service
-        * Acceptable Use Policy
+  * Requires:
+    * Review and adoption by board
+  * These include:
+    * Privacy Policy
+    * Scope/terms of Service
+    * Acceptable Use Policy
 * Organize and hold initial General Assembly to formally adopt by-laws, elect officers, etc.
-    * Blocked by:
-        * Need Gov't coop approval
-        * Draft by-laws should be pre-approved by members
-    * Requires:
-        * Time, place and agenda to be established and communicated to members in writing. (Aegir Summit, July 11, 2016)
+  * Blocked by:
+    * Need Gov't coop approval
+    * Draft by-laws should be pre-approved by members
+  * Requires:
+    * Time, place and agenda to be established and communicated to members in writing. (Aegir Summit, July 11, 2016)
 * Start a bank account
 * Join the Drupal Association
 * ...
- 
- 
+
+
 Closing
 -------
  
