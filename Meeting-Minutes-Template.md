@@ -47,11 +47,11 @@ Closing
 
 ### Next Meeting Date and Time
 
-It was agreed to have the board meetings on [Thursdays at 20:00 (UTC)].
+It was agreed to have the board meetings on [Thursdays at 19:00 (UTC)].
 
 Currently the location is online at https://appear.in/aegir.coop.
 
-Thus, the next board meeting is scheduled for Thursdays, **[date]**, at 20:00 (UTC).
+Thus, the next board meeting is scheduled for Thursdays, **[date]**, at 19:00 (UTC).
 
 ### Adjournment
 
