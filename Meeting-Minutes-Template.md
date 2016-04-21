@@ -4,7 +4,7 @@ Meeting of the [group]
 Date and Location
 -----------------
 
-**[date]**, at [time UTC](http://www.timeanddate.com/worldclock/meetingdetails.html?year=2016&month=2&day=4&hour=20&min=0&sec=0&p1=16&p2=179&p3=42&p4=165&p5=224) online at [https://appear.in/aegir.coop](https://appear.in/aegir.coop).
+**[date]**, at [time UTC](http://www.timeanddate.com/worldclock/meetingdetails.html?year=2016&month=2&day=4&hour=19&min=0&sec=0&p1=16&p2=179&p3=42&p4=165&p5=224) online at [https://appear.in/aegir.coop](https://appear.in/aegir.coop).
 
 Opening
 -------
