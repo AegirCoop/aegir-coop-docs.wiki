@@ -1,34 +1,35 @@
 Meeting of the Provisional Board of Directors
 =============================================
- 
+ 
 Date and Location
 -----------------
- 
-April 21, 2016, at [20:00 UTC]( http://www.timeanddate.com/worldclock/meetingdetails.html?year=2016&month=4&day=21&hour=20&min=0&sec=0&p1=16&p2=179&p3=42&p4=165&p5=224 ) online at [ https://plus.google.com/hangouts/_/ergonlogic.com/aegir-co-op ]( https://plus.google.com/hangouts/_/ergonlogic.com/aegir-co-op ).
+ 
+April 21, 2016, at [19:00 UTC]( http://www.timeanddate.com/worldclock/meetingdetails.html?year=2016&month=4&day=21&hour=19&min=0&sec=0&p1=16&p2=179&p3=42&p4=165&p5=224 ) online at [ https://plus.google.com/hangouts/_/ergonlogic.com/aegir-co-op ]( https://plus.google.com/hangouts/_/ergonlogic.com/aegir-co-op ).
 
- 
+ 
 Opening
 -------
- 
+ 
 The special meeting of the Aegir Cooperative Provisional Board was called to
-order at **20:00** (UTC) on 2016-04-21 by **TBD**.
- 
+order at **21:00** (UTC) on 2016-04-21 by **TBD**.
+ 
 ### Present
- 
-* TBD
+ 
+* Herman van Rink 
+* Christopher Gervais
 
 ### Quorum Validation:
- 
+ 
 N/A
- 
+ 
 ### Determination of Chairperson(s)
- 
+ 
 It was agreed that **TBD** preside over the meeting.
 
 ### Process change
 
 We will have an increasing amount of material to cover in each meeting. In order to make the most effective use of our time, I'd like to propose the following:
-    
+    
 * Items to be discussed ought to be added to the agenda no less than 24 hours before the next meeting. This will give participants a chance to:
  * properly prepare for the meeting (reading back-ground material, etc.)
  * determine how critical their participation in the meeting is, base on their interest in the issue planned for discussion.
@@ -53,9 +54,9 @@ Old Business [5m]
 
 * [Christopher] Draft git/voting/signing protocol [done]
 * [Christopher] Fix links on community archive and #aegir channel topic to point to docs.aegirproject.org [done]
-* [Christopher] Schedule coop training
-* [Christopher] Find alternative fundraising (t-shirt) site
-* [Christopher] Investigate paypal acct suspension
+* [Christopher] Schedule coop training [done]
+* [Christopher] Find alternative fundraising (t-shirt) site [not going to do -- feel free to volunteer]
+* [Christopher] Investigate paypal acct suspension [not done]
 
 ### Tasks from previous meeting
 
@@ -64,14 +65,14 @@ Old Business [5m]
 * (Christopher) Start setting up Aegir server on Linode to host co-op and project sites [in progress]
 * [Nicholas, Jon] Set up community coord site?
 * [Jon] Look into: https://assoc.drupal.org/drupal-hosting-supporter-program, etc.
-
+* [needs someone to step up] Add "Patches are Free software" clause to ToS? [moved to todo in https://github.com/AegirCoop/aegir-coop-docs/blob/terms-of-service/policies/terms-of-service.md
 
 ### Stalled tasks
 
 * [Herman, Christopher, ... ] Review http://aegirhostingsystem.com/, et. al. [stalled pending re-design]
-* (Nicholas, helmo) Scope of Service ? https://docs.acquia.com/ra/scope and Pantheon https://pantheon.io/docs/scope-of-support/ and https://web.berkeley.edu/web-hosting-pantheon and https://web.berkeley.edu/web-hosting-pantheon/memorandum-understanding-and-terms-service
-* (Nicholas) Spec out training services Partner ?? 
-* Add "Patches are Free software" clause to ToS? [needs someone to step up]
+* (Nicholas, helmo, Christopher) Scope of Service ? https://docs.acquia.com/ra/scope and Pantheon https://pantheon.io/docs/scope-of-support/ and https://web.berkeley.edu/web-hosting-pantheon and https://web.berkeley.edu/web-hosting-pantheon/memorandum-understanding-and-terms-service
+* (Nicholas) Spec out training services Partner ??
+
 
 
 New Business
@@ -79,19 +80,37 @@ New Business
 
 Tasks for next meeting:
 
-* TBD
+* Send coop training schedule email
+* Send follow-up email discussing the meeting w/ coop consultants
 
 ### 1. Meeting w/ Coop consultants [10m]
 
 * New signatures required
 * Next meeting w/ consultants April 21 (Christopher will report back at co-op mtg)
-  * Sign contract and provide cheques for the fees
-  * Review the changes to the application form
-  * Begin reviewing our draft by-laws, as well as the templates they provide.
+  * Signed contract invoice forthcoming 2-3 wks
+  * Review the changes to the application form (final version forthcoming by EOB tomorrow
+  * Next reviewing our draft by-laws, as well as the templates they provide.
+  * Schedule coop training
 
 ### 2. Event participation [5m]
 
 The following events are targeted by the co-op team for participation. They are listed in chronological order.
+
+#### 2.x [DrupalCon NewOrleans](https://neworleans2016.drupal.org/) - May 9, 2016
+
+* BOF: https://events.drupal.org/neworleans2016/bofs/aegir-community-cooperative
+* John
+
+
+#### 2.x [DrupalJam](http://drupaljam.nl/) - May 12, 2016
+
+* ~ 350 people
+* Herman is going
+
+#### 2.x [CiviCon North-West Europe](https://nweurope2016.civicrm.org/) - May 26, 2016
+
+* Herman is going
+
 
 #### 2.1. [DrupalNorth](http://www.drupalnorth.org/) -- June 16-19, 2016
 
@@ -108,6 +127,8 @@ The following events are targeted by the co-op team for participation. They are 
 * We should schedule a sprint too
 * Waiting for session proposals to open.
 * Suggested a full-day training to Forest
+* Interested parties:
+  * NDI
 
 
 #### 2.3. [Drupal GovCon](https://www.drupalgovcon.org) -- July 20-22
@@ -120,6 +141,7 @@ The following events are targeted by the co-op team for participation. They are 
 
 * helmo to keep an eye on it.
 
+
 ### 3. Marketing materials [10m]
 
 #### 3.1. T-shirts
@@ -130,10 +152,11 @@ The following events are targeted by the co-op team for participation. They are 
 #### 3.2. Sites
 
 coop:
-* aegir.coop:
-  * Install civi/drupal for signups, etc. on  new server (once it's ready)
+
+* aegir.coop (domain alias aegir.support):
+  * Install civi/drupal for signups, etc. on  new server (once it's ready)
 * aegirhostingsystem.com:
-  * deploy from backup (?) on  new server (once it's ready)
+  * deploy from backup (?) on  new server (once it's ready)
 * ask.aegir.support:
   * investigate current state of site
 * help.aegir.support/rt:
@@ -159,7 +182,7 @@ We should consider inviting "Outside Directors" to sit on our Board of Directors
 
 From [Investopedia](http://www.investopedia.com/terms/o/outsidedirector.asp):
 
-    Outside directors are advantageous to the company because they have very little conflict of interest and may see the big picture differently than insiders. The downside is that since they are less involved with the companies they represent, they may have less information upon which to base their decisions and reduced incentives to perform. [...]
+    Outside directors are advantageous to the company because they have very little conflict of interest and may see the big picture differently than insiders. The downside is that since they are less involved with the companies they represent, they may have less information upon which to base their decisions and reduced incentives to perform. [...]
 
 #### Criteria (proposed)
 
@@ -171,7 +194,7 @@ Outside directors should fulfill the following criteria to be seriously consider
 #### Candidates (proposed)
 
 The following candidates meet two (?) or more of the above criteria:
-    
+    
 * [Christopher] Christine Schoellhorn (Senior Technology and Innovation Officer at the National Democratic Institute for International Affairs)
 
 #### Next steps
@@ -202,11 +225,11 @@ http://coop.aegirproject.org/procedures/signing/
 
 Special Projects
 ----------------
- 
+ 
 ### 1. Founding of the Aegir Cooperative
- 
+ 
 Work remains to establish the coop. This includes:
- 
+ 
 * Submit forms to register our cooperative status with the Québec Government
   * Requires:
     * Agreement on the form particulars [done]
@@ -226,7 +249,7 @@ Work remains to establish the coop. This includes:
     * Write-up of explanatory text
 * Finish building marketing site
   * Requires:
-    * Some design work [WIP - theme conversion] 
+    * Some design work [WIP - theme conversion] 
     * Fleshing out text for [done]
 * Register 'aegir.coop' domain
   * Blocked by:
@@ -251,13 +274,13 @@ Work remains to establish the coop. This includes:
 
 Closing
 -------
- 
+ 
 ### Next Meeting Date and Time
- 
+ 
 It was agreed to have the board meetings on Thursdays at 20:00 (UTC). Currently the location is online at [https://plus.google.com/hangouts/_/ergonlogic.com/aegir-co-op] (https://plus.google.com/hangouts/_/ergonlogic.com/aegir-co-op).
- 
+ 
 Thus, the next board meeting is scheduled for Thursdays, **[date]**, at 20:00 (UTC).
- 
+ 
 ### Adjournment
- 
+ 
 At 21:00, **[name]** made a motion to adjourn the meeting, **[name]** seconded it.
