@@ -15,7 +15,8 @@ order at **21:00** (UTC) on 2016-04-28 by **TBD**.
  
 ### Present
  
-* TBD
+* Christopher
+* Herman
 
 ### Quorum Validation:
  
