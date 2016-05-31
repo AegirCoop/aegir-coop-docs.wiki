@@ -16,6 +16,10 @@ order at **21:00** (UTC) on 2016-05-26 by **TBD**.
 ### Present
  
 * Christopher Gervais
+* Colan Schwartz
+* Guillaume Boudrias
+* Herman van Rink
+* Jon Pugh
 
 ### Quorum Validation:
  
@@ -45,8 +49,8 @@ New Business
 
 Tasks for next meeting:
 
-* [Christopher] Send out t-shirts.
-* [Christopher] Ping Jon about Aegir Summit (get edit access, etc)
+* [Christopher] Send out t-shirts. [done]
+* [Christopher] Ping Jon about Aegir Summit (get edit access, etc) [done]
 
 ### 1. Meeting w/ Coop advisors [10m]
 
